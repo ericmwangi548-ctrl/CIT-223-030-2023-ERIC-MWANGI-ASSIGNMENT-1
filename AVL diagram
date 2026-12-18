@@ -1,0 +1,29 @@
+AVL Tree Diagram
+Input: 10, 20, 30, 40, 50, 25
+
+Step 1: Insert 10, 20, 30 (Left Rotation on 10)
+    10                 20
+      \               /  \
+       20     --->   10  30
+         \
+          30
+
+Step 2: Insert 40, 50 (Left Rotation on 30)
+      20                  20
+     /  \                /  \
+    10  30      --->    10  40
+          \                /  \
+          40              30  50
+            \
+            50
+
+Step 3: Insert 25 (Right-Left Rotation on 40, then 20)
+      20                   30
+     /  \                 /  \
+    10  40      --->     20  40
+       /  \             /  \   \
+      30  50           10  25  50
+     /
+    25
+
+Final Pre-order Output: 30 20 10 25 40 50
